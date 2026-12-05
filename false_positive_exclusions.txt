@@ -3,18 +3,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
+Blogger
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -26,7 +26,6 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
 TryHackMe
 Velomania
@@ -37,9 +36,6 @@ authorSTREAM
 dailykos
 fixya
 hunting
-igromania
 interpals
 mercadolivre
-opennet
-phpRU
 social.tchncs.de

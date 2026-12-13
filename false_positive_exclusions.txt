@@ -4,13 +4,11 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -18,9 +16,10 @@ Hubski
 Instapaper
 Linktree
 Memrise
+Minecraft
 ObservableHQ
+Odysee
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
@@ -46,3 +45,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster

@@ -32,6 +32,7 @@ Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -42,6 +43,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de

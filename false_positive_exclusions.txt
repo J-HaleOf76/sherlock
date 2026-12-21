@@ -11,7 +11,6 @@ Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
@@ -21,6 +20,7 @@ Memrise
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
@@ -32,9 +32,9 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos

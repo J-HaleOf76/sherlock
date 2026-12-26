@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
 Blogger
 Championat
 Chatujme.cz
@@ -11,7 +12,6 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gumroad
 Hashnode
 Hubski
 Instapaper
@@ -44,4 +44,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de

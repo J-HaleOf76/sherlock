@@ -3,7 +3,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codecademy
@@ -36,6 +35,7 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+YandexMusic
 authorSTREAM
 dailykos
 fixya
@@ -46,3 +46,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
